@@ -17,6 +17,9 @@ class User:
         """Log the user out."""
         return "User logged out successfully."
 
+    def get_username(self):
+        """Return the username."""
+        return self.username
 
 # Create a user
 user1 = User("zhala", "12345", "zhala@example.com")
