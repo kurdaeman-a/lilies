@@ -6,6 +6,8 @@ def get_product_brand_label(prod_name: str, brand: str | None) -> str:
     if brand is None:
         raise ValueError("Brand cannot be None")
 
-    # Intentional bug for testing/defect reporting:
-    # Allows empty/whitespace-only brand strings (like "" or "   ") instead of raising ValueError.
+    if not isinstance(brand, str) or not brand.strip():
+        raise ValueError("Brand cannot be empty")
+
     return f"Brand: {brand}"
+#```[cite: 56]
