@@ -18,3 +18,8 @@ class TestTrendingSection(unittest.TestCase):
         for l,exp in [(5,5),(10,10),(15,15)]:
             with self.subTest(limit=l):
                 self.assertEqual(len(get_trending_items(items,limit=l)),exp)
+
+    def test_negative_limit_error(self):
+        items = [{'id': 1, 'popularity': 10}]
+        with self.assertRaises(ValueError):
+            get_trending_items(items, limit=-1)
