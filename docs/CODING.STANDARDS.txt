@@ -1,0 +1,21 @@
+# Coding Standard – Online Beauty Shop
+
+## 1. Code Standards (Product Standard)
+
+- Follow PEP 8 coding conventions.
+- Use meaningful variable and function names.
+- Functions should use verbs; classes should use nouns.
+- Constants should be written in UPPERCASE.
+- Every class and public function must have a docstring.
+- Avoid magic numbers.
+- Avoid if statements nested more than two levels.
+- Each class should have one clear responsibility (Single Responsibility Principle).
+
+## 2. Git Standards (Process Standard)
+
+- Never commit directly to main.
+- Create one feature branch per feature or assigned task.
+- Branch names should follow: feature/short-name
+- Commit messages must start with a verb (Add, Fix, Update).
+- Make small, meaningful commits.
+- Merge into main only through a reviewed pull request.
